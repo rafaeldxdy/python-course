@@ -21,16 +21,13 @@ print('Adding a new line \n to a phrase')
 
 print('My favorite programming languages are: \n \t Python \n \t\t C \n \t\t\t C++')
 
-message = 'Python    '
-print(message.rstrip())
-
-message = '    Python'
-print(message.lstrip())
-
 message = '    Python    '
-lmessage = message.lstrip()
-print(lmessage)
+print(message)
+print(message.rstrip())
+print(message.lstrip())
+print(message.strip())
 
-rmessage = lmessage.rstrip()
-print(rmessage)
-
+# removing prefixes
+url = 'https://google.com'
+print(url.removeprefix('https://'))
+print(url.removesuffix('.com'))
