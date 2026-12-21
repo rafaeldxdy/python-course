@@ -1,1 +1,0 @@
-print('testing GitHub Codespaces on my Galaxy A56 5G')
